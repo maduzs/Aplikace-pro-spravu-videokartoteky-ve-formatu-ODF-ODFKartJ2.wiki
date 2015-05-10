@@ -2,10 +2,10 @@ Welcome to the Aplikace-pro-spravu-videokartoteky-ve-formatu-ODF-ODFKartJ2- wiki
 
 
 ## Priebeh:
-9. 5. 2013 - popis exportu a importu dat z ODF souborů pomocí ODFDOM ()
-9. 5. 2013 - popis triedy pre DOM Manager pre obsluhu práce s tabulkou ()
-9. 5. 2013 - vytvorený Use Case Diagram 
-7. 5. 2013 - popis komponenty pro obsluhu Google Drive ([link](https://github.com/maduzs/Aplikace-pro-spravu-videokartoteky-ve-formatu-ODF-ODFKartJ2/wiki/ExportImportODF)) 
+ * 10.5.2015 - Diagramy ()
+ * 9.5.2015 - popic exportu a importu dat z ODF suborov pomocou ODFDOM()
+ * 9. 5. 2015 - popis triedy pre DOM Manager pre obsluhu práce s tabulkou ()
+ * 7. 5. 2015 popis komponenty pre obsluhu Google Drive ([link](https://github.com/maduzs/Aplikace-pro-spravu-videokartoteky-ve-formatu-ODF-ODFKartJ2/wiki/ExportImportODF)) 
 
 ## Clenovia tymu:
 
