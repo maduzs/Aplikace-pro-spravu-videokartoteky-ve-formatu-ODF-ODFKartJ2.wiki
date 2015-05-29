@@ -15,4 +15,4 @@ Welcome to the Aplikace-pro-spravu-videokartoteky-ve-formatu-ODF-ODFKartJ2- wiki
 
 **Lukáš Farkaš**
 
-**Maroš Valteris**
+**Maroš Valter**
