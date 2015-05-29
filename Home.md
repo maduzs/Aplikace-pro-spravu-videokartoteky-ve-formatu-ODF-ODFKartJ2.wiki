@@ -9,8 +9,10 @@ Welcome to the Aplikace-pro-spravu-videokartoteky-ve-formatu-ODF-ODFKartJ2- wiki
 
 ## Clenovia tymu:
 
-**Matúš Novák - Logika**
+**Matúš Novák**
 
-**Michal Taraj - GUI**
+**Michal Taraj**
 
-**Lukáš Farkaš - ODF + Google Drive**
+**Lukáš Farkaš**
+
+**Maroš Valteris**
