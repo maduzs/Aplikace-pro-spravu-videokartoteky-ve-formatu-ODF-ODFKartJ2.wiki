@@ -1,38 +1,38 @@
 ### Google Drive
 
-Služba Google Drive poskytuje uživatelům webové úložiště pro vytváření, načítání, ukládání a sdílení souborů. V aplikaci VideoDesGAppas bude služba využita pro ukládání dokumentů s domácí videotékou a jejich opětovné načítání.
-### Připojení ke Google Drive
+Služba Google Drive poskytuje užívateľom webové úložisko pre vytváranie, načítanie, ukladanie a zdielanie súborov. V aplikácii Aplikácia pro spravu videokartoteky bude služba využitá pre ukladanie dokumentov s domácou videotékou a ich opätovné načítanie.
+### Pripojenie ku Google Drive
 
-Všechny požadavky na Google Drive musí být autorizovány autentizovaným uživatelem pomocí OAuth 2.0 protokolu.
+Všetky požiadavky na Google Drive musia byť autorizované autentizovaným užívateľom pomocou OAuth 2.0 protokolu.
 
 Postup:
 
-    Uživatel je přesměrován na OAuth dialog, jehož prostřednictvím může aplikaci poskytnout přístup ke svým datům uloženým na Google Drive
-    Pokud jej schválí, je vygenerován autorizační kód.
-    Uživatel vloží autorizační kód do aplikace
-    Aplikace vytvoří autorizované připojení ke Google Drive 
+    Užívateľ je presmerovaný na OAuth dialóg, pomocou ktorého môže aplikácii poskytnúť prístup k svojim dátam uloženým na Google Drive
+    Pokiaľ jej schváli, je vygenerovaný autorizačný kód.
+    Užívateľ vloží autorizačný kód do aplikácie
+    Aplikácia vytvorí autorizované pripojenie ku Google Drive 
 
-Implementace
+Implementácia
 
-Komponeneta pro práci se službou Google Drive se skládá ze dvou tříd:
+Komponeneta pre prácu so službou Google Drive sa skladá z dvoch tried:
 
     GoogleConnection
     GoogleDriveService 
 
-### Třída GoogleConnection
+### Trieda GoogleConnection
 
-Každá instance třídy reprezentuje jedinečné připojení ke službám Google. Vzhledem k tomu, že se jedná o desktopovou aplikaci, bude v každém okamžiku existovat pouze jediné připojení ke službám Google -> využijeme návrhový vzor singleton. Metody:
+Každá inštancia triedy reprezentuje jedinečné pripojenie k službám Google. Vzhľadom na to, že sa jedná o desktopovú aplikáciu, bude v každom okamihu existovať iba jediné pripojenie k službám Google -> využijeme návrhový vzor singleton. Metódy:
 
-    public static GoogleConnection getConnection(). Vrací instanci jedinou instanci GoogleConnection v aplikaci.
-    public String getAuthentizationUrl(). Vrací odkaz na OAuth dialog pro přihlášení uživatele ke svému účtu Google a autorizování aplikace VideoDesGApps.
-    public boolean connect(String code). Vytvoří připojení ke službě Google Drive a autorizuje jej pomocí předaného autorizačního kódu.
-    public GoogleDriveService buildService(). Pokud je vytvořeno připojení, vrátí instanci GoogleDriveService, jinak null.
-    public boolean close(). Uzavře připojení. 
+    public static GoogleConnection getConnection(). Vracia inštanciu GoogleConnection v aplikácii.
+    public String getAuthentizationUrl(). Vracia odkaz na OAuth dialog pre prihlásenie užívateľa ku svojmu účtu Google a autorizovanie aplikácie Aplikácia pro spravu videokartoteky.
+    public boolean connect(String code). Vytvorí pripojenie k službe Google Drive a autorizuje ju pomocou poskytnutého autorizačného kódu.
+    public GoogleDriveService buildService(). Ak je vytvorené pripojenie, vráti inštanciu GoogleDriveService, inak null.
+    public boolean close(). Uzavre pripojenie. 
 
-### Třída GoogleDriveService
+### Trieda GoogleDriveService
 
-Reprezentuje síťové úložiště Google Drive. Poskytuje metody pro stahování, otevírání a ukládání souborů.
-**Příklad použití**
+Reprezentuje sieťové úložisko Google Drive. Poskytuje metody pre sťahovanie, otváranie a ukladanie súborov.
+**Príklad použitia**
 
 GoogleConnection gc = new GoogleConnection();
 GoogleDriveService gds;
